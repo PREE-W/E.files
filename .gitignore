@@ -1,0 +1,15 @@
+.idea/
+.vscode/
+
+*.swp
+*.swo
+
+*.tmp
+*.bak
+*.log
+
+.env
+.env.*
+
+.cache/
+
